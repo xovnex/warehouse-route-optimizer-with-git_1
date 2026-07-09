@@ -8,7 +8,7 @@ Neighbor + 2-opt con reinicios aleatorios) para el orden óptimo de visita.
 El picking representa hasta el 50-60% del tiempo operativo en un almacén —
 optimizar rutas es uno de los problemas con mayor ROI directo en logística.
 
-## Demo
+## Demo#
 
 - **Frontend (GitHub Pages):** https://xovnex.github.io/warehouse-route-optimizer/
 - **API (backend):** desplegar según instrucciones abajo (Render/Railway)
